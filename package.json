@@ -6,14 +6,29 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch:node-runtime": "node scripts/fetch-node-runtime.mjs"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/preferences": "^9.0.3",
+    "docx": "^9.24.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.98.0",
+    "mammoth": "^1.13.1",
     "next": "16.5.3",
+    "pptxgenjs": "^4.0.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Android build outputs
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/app/src/main/assets/public/
+/android/app/src/main/assets/capacitor.config.json
+/android/app/src/main/assets/capacitor.plugins.json
+
+# APK / signing
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Node runtime (fetched by scripts/fetch-node-runtime.mjs)
+/android/app/src/main/jniLibs/
+/android/app/src/main/cpp/libnode/

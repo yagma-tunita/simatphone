@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">simatphone</string>
+    <string name="title_activity_main">simatphone</string>
+    <string name="package_name">com.openandroid.app</string>
+    <string name="custom_url_scheme">com.openandroid.app</string>
+    <string name="accessibility_label">simatphone 手机控制</string>
+    <string name="accessibility_description">允许 simatphone 读取屏幕内容、点击、滑动和输入文字，从而在手机上代替你操作其他应用。请只在你信任的助手下开启。</string>
+</resources>
